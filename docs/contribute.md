@@ -1,6 +1,6 @@
 ---
 title: Contribute
-subtitle: Ways you can support the project with and without contributing code
+subtitle: Ways you can support the project with and without contributing code.
 description: Ways to contribute to JupyterHub, from answering questions to improving docs and code.
 ---
 
@@ -13,7 +13,7 @@ Other ways to help:
 - Improve the docs.
   See [where our documentation is located](#contribute-docs).
 - Join a [Collaboration Cafe](#collab-cafe) to meet the team and get help.
-- Pick up a [good first issue](https://github.com/issues?q=org%3Ajupyterhub+is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22).
+- Pick up a [good first issue](https://github.com/search?q=org%3Ajupyterhub+is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22&type=issues).
   Leave a comment on the issue before you start work.
 
 (contribute-docs)=
@@ -23,6 +23,6 @@ Our documentation is split across a few places:
 
 - [This site](https://github.com/jupyterhub/jupyterhub.github.io): project-wide pages like this one.
 - [The Team Compass](https://github.com/jupyterhub/team-compass): team practices, policies, and meetings.
-- The repository of each tool, see [the list of repositories](./repositories.md).
+- [Each tool's repository](./repositories.md): docs for that tool.
 
 To build and edit the documentation in our repositories, see [Writing documentation](xref:compass#contribute/documentation) in the Team Compass.

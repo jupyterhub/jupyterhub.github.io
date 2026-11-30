@@ -21,7 +21,7 @@ The easiest place to start.
 
 :::{card} Zero to JupyterHub
 :link: https://z2jh.jupyter.org
-For larger groups, on Kubernetes (in the cloud or on your own hardware).
+For larger groups, on Kubernetes.
 :::
 
 :::{card} JupyterHub Application Docs
@@ -40,10 +40,10 @@ Read the [Institutional FAQ](xref:jupyterhub#faq:institutional) and see [who use
 The JupyterHub team also maintains Binder, which builds and shares reproducible computing environments.
 
 ::::{grid} 1 1 3 3
-:::{card} mybinder.org
+:::{card} `mybinder.org`
 :link: https://mybinder.org
 Turn a Git repository into a live environment that anyone can open in their browser.
-A free service run by the JupyterHub team.
+A free service run by a federation of organizations, coordinated by the Binder team.
 :::
 
 :::{card} BinderHub
@@ -80,7 +80,7 @@ Ways to help, with or without contributing code.
 
 ## Blog posts
 
-The latest JupyterHub posts from [the Jupyter Community Blog](https://blog.jupyter.org/).
+The latest JupyterHub posts from [the Jupyter Blog](https://blog.jupyter.org/).
 
 :::{listing}
 :source: yaml

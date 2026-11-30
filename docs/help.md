@@ -23,7 +23,7 @@ Here's a short list of the main ones people look for:
 :::
 
 :::{card} Binder
-- [mybinder.org](https://mybinder.readthedocs.io)
+- [mybinder.org user guide](https://mybinder.readthedocs.io)
 - [BinderHub](https://binderhub.readthedocs.io)
 - [repo2docker](https://repo2docker.readthedocs.io)
 :::

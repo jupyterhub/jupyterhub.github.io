@@ -17,7 +17,7 @@ project:
     - https://github.com/myst-contrib/myst-listing/releases/latest/download/plugin.mjs
     # Footer at the bottom of the page
     - https://github.com/jupyter-book/myst-plugins/releases/download/footer-latest/index.mjs
-    # {icon} role for icons in cards and UI
+    # {icon} role for icons in cards etc
     - https://github.com/myst-contrib/myst-iconify/releases/latest/download/index.mjs
   toc:
     - file: index.md
@@ -38,8 +38,8 @@ site:
       url: https://compass.hub.jupyter.org
     - title: JupyterHub Contrib
       url: https://contrib.hub.jupyter.org
-  parts:
-    navbar_end: _parts/navbar_end.md
+    - title: Chat
+      url: https://jupyter.zulipchat.com/#narrow/channel/469744-jupyterhub
   options:
     logo: ./_static/images/logo.svg
     logo_dark: ./_static/images/logo-dark.svg
