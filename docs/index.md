@@ -10,6 +10,7 @@ JupyterHub can run in the cloud, on an HPC system, or on your own servers.
 ## Deploy a JupyterHub
 
 Pick the option that fits the size of your group and your infrastructure.
+Not sure which one? See [ways to deploy JupyterHub](./deploy.md).
 
 ::::{grid} 1 1 3 3
 :::{card} The Littlest JupyterHub

@@ -10,6 +10,8 @@ project:
     compass: https://compass.hub.jupyter.org/
     jupyterhub: https://jupyterhub.readthedocs.io/en/latest/
     governance: https://jupyter.org/governance/
+    tljh: https://tljh.jupyter.org/en/latest/
+    z2jh: https://z2jh.jupyter.org/en/latest/
   plugins:
     # The {listing} plugin is used for listing repositories etc
     - https://github.com/myst-contrib/myst-listing/releases/latest/download/plugin.mjs
@@ -19,6 +21,8 @@ project:
     - https://github.com/myst-contrib/myst-iconify/releases/latest/download/index.mjs
   toc:
     - file: index.md
+    - file: deploy.md
+      title: 🚀 Ways to deploy
     - file: help.md
       title: 🙋 Get help
     - file: community.md
