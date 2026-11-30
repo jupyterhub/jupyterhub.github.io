@@ -18,5 +18,5 @@ site:
     - title: 👥 JupyterHub Contrib
       url: https://contrib.hub.jupyter.org
   options:
-    logo: ./_static/images/logo.png
-    logo_dark: ./_static/images/logo-dark.png
+    logo: ./_static/images/logo.svg
+    logo_dark: ./_static/images/logo-dark.svg
