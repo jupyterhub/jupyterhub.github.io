@@ -1,6 +1,10 @@
+---
+description: All active repositories in the JupyterHub GitHub organization.
+---
+
 # Repositories
 
-All active repositories in the [JupyterHub GitHub organization](https://github.com/jupyterhub).
+Every active repository in the [JupyterHub GitHub organization](https://github.com/jupyterhub), sorted by stars.
 
 (repositories-listing)=
 :::{listing}

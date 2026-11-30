@@ -4,10 +4,25 @@ extends:
 project:
   id: jupyterhub-project
   title: JupyterHub Project
+  description: Open source tools that give each person in a group their own interactive computing environment on shared infrastructure.
   github: https://github.com/jupyterhub/jupyterhub.github.io
+  references:
+    compass: https://compass.hub.jupyter.org/
+    jupyterhub: https://jupyterhub.readthedocs.io/en/latest/
+    governance: https://jupyter.org/governance/
   plugins:
     - https://github.com/myst-contrib/myst-listing/releases/latest/download/plugin.mjs
     - https://github.com/jupyter-book/myst-plugins/releases/download/footer-latest/index.mjs
+  toc:
+    - file: index.md
+    - file: help.md
+      title: 🙋 Get help
+    - file: community.md
+      title: 🌍 Community
+    - file: contribute.md
+      title: 🙌 Contribute
+    - file: repositories.md
+      title: 📦 Repositories
 site:
   template: book-theme
   nav:
