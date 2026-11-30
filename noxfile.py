@@ -29,6 +29,7 @@ def docs(session):
 
 
 @nox.session(name="docs-live")
+@nox.session(name="docs:live")
 def docs_live(session):
     """Start a live-preview server for the documentation."""
     _fetch_data(session)
