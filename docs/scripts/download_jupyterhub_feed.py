@@ -3,8 +3,8 @@ import yaml
 from pathlib import Path
 from time import strftime
 
-# A list of all blog posts with the "jupyterhub" tag
-URL_JUPYTER_BLOG = "https://medium.com/feed/jupyter-blog/tagged/jupyterhub"
+# Atom feed of Jupyter blog posts tagged "JupyterHub"
+URL_JUPYTER_BLOG = "https://blog.jupyter.org/feeds/tag-jupyterhub.atom.xml"
 
 if __name__ == "__main__":
     resp = feedparser.parse(URL_JUPYTER_BLOG)

@@ -4,19 +4,42 @@ extends:
 project:
   id: jupyterhub-project
   title: JupyterHub Project
+  description: Open source tools that give each person in a group their own interactive computing environment on shared infrastructure.
   github: https://github.com/jupyterhub/jupyterhub.github.io
+  references:
+    compass: https://compass.hub.jupyter.org/
+    jupyterhub: https://jupyterhub.readthedocs.io/en/latest/
+    governance: https://jupyter.org/governance/
+    tljh: https://tljh.jupyter.org/en/latest/
+    z2jh: https://z2jh.jupyter.org/en/latest/
   plugins:
+    # The {listing} plugin is used for listing repositories etc
     - https://github.com/myst-contrib/myst-listing/releases/latest/download/plugin.mjs
+    # Footer at the bottom of the page
     - https://github.com/jupyter-book/myst-plugins/releases/download/footer-latest/index.mjs
+    # {icon} role for icons in cards etc
+    - https://github.com/myst-contrib/myst-iconify/releases/latest/download/index.mjs
+  toc:
+    - file: index.md
+    - file: deploy.md
+      title: 🚀 Ways to deploy
+    - file: help.md
+      title: 🙋 Get help
+    - file: community.md
+      title: 🌍 Community
+    - file: contribute.md
+      title: 🙌 Contribute
+    - file: repositories.md
+      title: 📦 Repositories
 site:
   template: book-theme
   nav:
-    - title: 🧭 Team Compass
+    - title: Team Compass
       url: https://compass.hub.jupyter.org
-    - title: 🗣️ Community Chat
-      url: https://jupyter.zulipchat.com/#narrow/channel/469744-jupyterhub
-    - title: 👥 JupyterHub Contrib
+    - title: JupyterHub Contrib
       url: https://contrib.hub.jupyter.org
+    - title: Chat
+      url: https://jupyter.zulipchat.com/#narrow/channel/469744-jupyterhub
   options:
-    logo: ./_static/images/logo.png
-    logo_dark: ./_static/images/logo-dark.png
+    logo: ./_static/images/logo.svg
+    logo_dark: ./_static/images/logo-dark.svg
