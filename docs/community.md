@@ -15,8 +15,8 @@ Our [Team Compass](xref:compass) describes how the team works in more detail.
 (collab-cafe)=
 ## Meet us at a Collaboration Cafe
 
-The JupyterHub and Jupyter Book communities host a Collaboration Café a few days each month.
-Anyone can join to ask questions, get help with a first contribution, or work alongside the team.
+The JupyterHub and Jupyter Book communities host a Collaboration Café roughly twice a month. See the JupyterHub meeting calendar below for details. 
+Anyone can join to ask questions, get help with a first contribution, get to know other contributors, or work alongside the team.
 See [the Collaboration Cafe guide](xref:compass#collab-cafe) for the call link and notes.
 
 :::{iframe} https://calendar.google.com/calendar/embed?src=aqpkui5q7oi32pk9tcp53hnssc%40group.calendar.google.com&ctz=America%2FLos_Angeles
